@@ -8,6 +8,7 @@ Currently working as a Digital Marketing Specialist at Ahmed Food Products (Pvt)
 
 - Website: https://salauddinahmed.netlify.app/
 - Facebook: https://www.facebook.com/salauddindigitalmarketing/
+- Facebook Page: https://www.facebook.com/salauddindigitalmarketer/
 - Instagram: https://www.instagram.com/salauddindigitalmarketing/
 - X: https://x.com/salauddindm
 - LinkedIn: https://www.linkedin.com/in/salauddindigitalmarketer/
